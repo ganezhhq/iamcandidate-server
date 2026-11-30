@@ -17,7 +17,8 @@ lint = true
 capabilities = "CAPABILITY_IAM"
 confirm_changeset = true
 resolve_s3 = true
-resolve_image_repos = true
+# Keep the live compiler image in the dedicated ECR repository.
+image_repositories = ["LatexFunction=321323327217.dkr.ecr.ap-south-1.amazonaws.com/iamcandidate-latex"]
 s3_prefix = "personal-os-dev"
 parameter_overrides = "Stage=\"dev\" AllowedOrigins=\"http://localhost:3000,http://localhost:3002,https://knot-ui-eight.vercel.app,https://meganeshguru.web.app,https://meganeshguru.firebaseapp.com\""
 
